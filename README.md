@@ -1,8 +1,8 @@
 # Chat Z.AI Desktop App
 
-![Chat Z.AI Home](https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=A+beautiful+photorealistic+mockup+of+a+modern+Windows+11+desktop+app+named+Chat+Z.AI.+The+app+window+is+open+on+a+sleek+minimalist+desktop+background.+The+app+interface+shows+a+clean+white+theme%2C+a+greeting+%22Hi%2C+I%27m+Z.ai%22+in+the+center%2C+and+a+chat+input+box+at+the+bottom.+High+quality%2C+soft+lighting%2C+professional+UI%2FUX+presentation&image_size=landscape_16_9)
+![Chat Z.AI Home](mockup1.jpg)
 
-![Chat Z.AI Dashboard](https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=A+stunning+3D+rendered+mockup+of+a+Chat+Z.AI+desktop+application+running+on+a+laptop+screen.+The+app+shows+a+modern+sidebar+on+the+left+with+chat+history%2C+and+a+main+chat+area+with+a+model+selector+dropdown+showing+%22GLM-4.7%22.+Elegant%2C+clean%2C+dribbble-style+portfolio+presentation%2C+shallow+depth+of+field&image_size=landscape_16_9)
+![Chat Z.AI Dashboard](mockup2.jpg)
 
 **Learn more about Z.AI GLM Models:** [Subscribe to Z.AI](https://z.ai/subscribe?ic=ROK78RJKNW)
 
