@@ -4,6 +4,8 @@
 
 ![Chat Z.AI Dashboard](mockup2.jpg)
 
+> **Built using SOLO 3 web edition**
+
 **Learn more about Z.AI GLM Models:** [Subscribe to Z.AI](https://z.ai/subscribe?ic=ROK78RJKNW)
 
 ## Overview
