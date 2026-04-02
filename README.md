@@ -1,8 +1,8 @@
 # Chat Z.AI Desktop App
 
-![Chat Z.AI Home](https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=A+clean+minimal+desktop+app+interface+for+an+AI+chat+named+Chat+Z.AI%2C+light+theme%2C+showing+a+welcome+screen+with+the+text+%27Hi%2C+I%27m+Z.ai%27+and+a+modern+chat+input+box+at+the+bottom&image_size=landscape_4_3)
+![Chat Z.AI Home](screenshot1.png)
 
-![Chat Z.AI Dashboard](https://coreva-normal.trae.ai/api/ide/v1/text_to_image?prompt=A+modern+desktop+app+interface+for+Chat+Z.AI%2C+light+theme%2C+showing+a+sidebar+on+the+left+with+chat+history%2C+and+a+main+chat+area+with+a+welcome+message+%27Hi%2C+Rom%27+and+a+model+selector+dropdown+for+GLM-4.7&image_size=landscape_4_3)
+![Chat Z.AI Dashboard](screenshot2.png)
 
 **Learn more about Z.AI GLM Models:** [Subscribe to Z.AI](https://z.ai/subscribe?ic=ROK78RJKNW)
 
